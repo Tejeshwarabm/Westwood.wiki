@@ -1,0 +1,7 @@
+# This is wiki for Assignment #GP4 in CS821
+
+## Weekly progress
+
+### Week 1 (March 08 - 14, 2017)
+
+- Completed setting up a github repository for this project.
