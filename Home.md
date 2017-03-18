@@ -11,3 +11,6 @@
 ### Week 2 (March 15 - 21, 2017)
 
 - Finished studying the paper on the working of TCP Westwood and Westwood+ and implementation of the same in ns-3.
+- Consulted the course instructor on further work.
+- Studied the TCP evaluation Internet Draft to work on desired topology.
+- Added and compiled the "wireless-point-to-point-dumbbell" module..
