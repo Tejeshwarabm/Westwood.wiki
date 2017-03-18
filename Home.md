@@ -7,3 +7,7 @@
 - Completed setting up a github repository for this project.
 - Consulted the course instructor to get advise to start the project.
 - Synchronized the local repository with remote github repository.
+
+### Week 2 (March 15 - 21, 2017)
+
+- Finished studying the paper on the working of TCP Westwood and Westwood+ and implementation of the same in ns-3.
