@@ -14,3 +14,4 @@
 - Consulted the course instructor on further work.
 - Studied the TCP evaluation Internet Draft to work on desired topology.
 - Added and compiled the "wireless-point-to-point-dumbbell" module.
+- Designed an example for wireless dumbbell topology according to the ietf documentation.
