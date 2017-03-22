@@ -19,3 +19,4 @@
 ### Week 2 (March 22 - 28, 2017)
 
 - Throughput functionality added to an example.
+- Work progress had discussed with course instructor.
