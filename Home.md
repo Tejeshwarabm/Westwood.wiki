@@ -15,3 +15,7 @@
 - Studied the TCP evaluation Internet Draft to work on desired topology.
 - Added and compiled the "wireless-point-to-point-dumbbell" module.
 - Designed an example for wireless dumbbell topology according to the ietf documentation.
+
+### Week 2 (March 22 - 28, 2017)
+
+- Throughput functionality added to an example.
