@@ -20,3 +20,13 @@
 
 - Throughput functionality added to an example.
 - Work progress had discussed with course instructor.
+- Optimized the evaluation process.
+
+
+### Week 2 (March 29 - April 4, 2017)
+
+- Calculated throughput at each receiver node.
+- Average goodput calculation has been added.
+- TCPW and TCPW+ has been verified with different RAAs.
+
+ 
