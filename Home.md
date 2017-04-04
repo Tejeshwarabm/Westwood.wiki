@@ -23,10 +23,16 @@
 - Optimized the evaluation process.
 
 
-### Week 2 (March 29 - April 4, 2017)
+### Week 3 (March 29 - April 4, 2017)
 
 - Calculated throughput at each receiver node.
 - Average goodput calculation has been added.
 - TCPW and TCPW+ has been verified with different RAAs.
 
- 
+### Week 4 (April 5 - April 11, 2017)
+
+- Throughput graphs have been generated for the below RAAs.
+   - Auto Rate Fallback (ARF)
+   - Adoptive Auto Rate Fallback (AARF)
+   - Ideal (RBAR)
+   - MINSTREL
