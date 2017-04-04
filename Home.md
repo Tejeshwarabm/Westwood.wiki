@@ -26,7 +26,7 @@
 ### Week 3 (March 29 - April 4, 2017)
 
 - Calculated throughput at each receiver node.
-- Average goodput calculation has been added.
+- Goodput calculation function has been added.
 - TCPW and TCPW+ has been verified with different RAAs.
 
 ### Week 4 (April 5 - April 11, 2017)
