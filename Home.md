@@ -36,3 +36,9 @@
    - Adoptive Auto Rate Fallback (AARF)
    - Ideal (RBAR)
    - MINSTREL
+
+### Week 5 (April 11 - April 17, 2017)
+
+- Compared the results of different RAAs under TCP Westwood and Westwood Plus.
+- Throughput graphs were plotted for the same and found that TCP Westwood plus performs better than TCP Westwood.
+- By all these observation we have come to conclusion that TCP Westwood plus is gives better throughput, and able to utilize bandwidth more effectively compare with TCP Westwood. However both TCP are not good for video streaming application.
