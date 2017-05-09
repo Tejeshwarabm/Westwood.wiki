@@ -36,6 +36,7 @@
    - Adoptive Auto Rate Fallback (AARF)
    - Ideal (RBAR)
    - MINSTREL
+   - ONOE
 
 ### Week 5 (April 11 - April 17, 2017)
 
